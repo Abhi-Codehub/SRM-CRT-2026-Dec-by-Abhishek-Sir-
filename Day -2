@@ -110,3 +110,21 @@ class Solution {
         return -1;
     }
 }
+
+Better 
+class Solution {
+    public int missingNumber(int[] nums) {
+        int n = nums.length;
+        boolean[] present = new boolean[n + 1];
+
+        for(int i = 0; i < n; i++) {
+            present[nums[i]] = true;
+        }
+        for(int i = 0; i <= n; i++) {
+            if(!present[i]){
+                return i;
+            }
+        }
+        return -1;
+    }
+}
