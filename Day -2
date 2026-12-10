@@ -167,3 +167,35 @@ class Solution {
         return waterlogged;
     }
 }
+
+Question - 5
+Longest Consecutive sequence 
+Leetcode 128 
+Brute 
+class Solution {
+    public int longestConsecutive(int[] nums) {
+        int longest = 0;
+        for(int i = 0; i < nums.length; i++) {
+            int current = nums[i];
+            int length = 1;
+
+            while(true){
+                boolean found = false;
+                for(int j = 0; j < nums.length; j++){
+                    if(nums[j] == current + 1){
+                        found = true;
+                        break;
+                    }
+                }
+                if(found){
+                    current++;
+                    length++;
+                } else {
+                    break;
+                }
+            }
+            longest = Math.max(longest, length);
+        }
+        return longest;
+    }
+}
