@@ -96,3 +96,14 @@ public class Main
 		System.out.println(factorial(n));
 	}
 }
+
+Question - 4
+Fibonnaci Series 
+Leetcode 509 
+class Solution {
+    public int fib(int n) {
+        if(n == 0) return 0;
+        if(n == 1 || n == 2) return 1;
+       return fib(n - 1) + fib(n - 2); 
+    }
+}
