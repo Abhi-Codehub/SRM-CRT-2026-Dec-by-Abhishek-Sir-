@@ -120,6 +120,7 @@ class Solution {
 
 Question - 5 
 Rat in a Maze 
+Find if it reaches to the End or not (return True/False)
 public class Main
 {
     public static boolean ratInMaze(int[][] maze, int n, int m, int row, int col) {
